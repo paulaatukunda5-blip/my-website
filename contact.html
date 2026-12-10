@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | My Portfolio</title>
+  <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/custom.css">
+</head>
+<body>
+<div id="site-menu"></div>
+
+<div id="site-hero" data-title="Let’s start a conversation"
+  data-text="Tell me what you’re building, learning or imagining."></div>
+
+<main class="section">
+  <div class="container">
+    <div class="row g-5 align-items-start">
+      <div class="col-lg-5">
+        <p class="eyebrow">Get in touch</p>
+        <h2>Good work starts with a simple hello.</h2>
+        <p>Use this form to share a little about your idea. I’ll be glad to hear what you have in mind.</p>
+        <div class="contact-note"><strong>What to include</strong><span>Your name, what you need and the best way to reach you.</span></div>
+      </div>
+      <div class="col-lg-7">
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="mb-3">
+            <label for="name" class="form-label">Your name</label>
+            <input type="text" id="name" name="name" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label for="email" class="form-label">Your email</label>
+            <input type="email" id="email" name="email" class="form-control" required>
+          </div>
+          <div class="mb-3">
+            <label for="message" class="form-label">Message</label>
+            <textarea id="message" name="message" rows="5" class="form-control"
+              required></textarea>
+          </div>
+          <button type="submit" class="btn btn-accent">Send message</button>
+          <p id="formStatus" class="form-status" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</main>
+
+<div id="site-footer"></div>
+
+<script
+  src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js">
+</script>
+<script src="js/includes.js"></script>
+<script src="js/script.js"></script>
+</body>
+</html>
